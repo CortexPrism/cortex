@@ -505,7 +505,7 @@ async function setupPassword(e) {
 function updateProviderForm() {
   const kind = document.getElementById('provider-kind').value;
   const defaults = {
-    anthropic: 'claude-sonnet-4-5', openai: 'gpt-4o', google: 'gemini-2.0-flash',
+    anthropic: 'claude-sonnet-4-5', openai: 'gpt-4o', google: 'gemini-3.6-flash',
     mistral: 'mistral-large-latest', groq: 'llama-3.3-70b-versatile',
     deepseek: 'deepseek-chat', openrouter: 'openai/gpt-4o', xai: 'grok-2-latest',
     together: 'meta-llama/Llama-3.3-70B-Instruct-Turbo', ollama: 'llama3.2',

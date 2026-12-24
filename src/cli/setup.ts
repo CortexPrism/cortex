@@ -62,7 +62,7 @@ async function testConnection(
 const PROVIDER_LABELS: Record<string, { label: string; defaultModel: string }> = {
   anthropic: { label: 'Anthropic (Claude)', defaultModel: 'claude-sonnet-4-5' },
   openai: { label: 'OpenAI (GPT-4o)', defaultModel: 'gpt-4o' },
-  google: { label: 'Google (Gemini)', defaultModel: 'gemini-2.0-flash' },
+  google: { label: 'Google (Gemini)', defaultModel: 'gemini-3.6-flash' },
   mistral: { label: 'Mistral AI', defaultModel: 'mistral-large-latest' },
   groq: { label: 'Groq', defaultModel: 'llama-3.3-70b-versatile' },
   deepseek: { label: 'DeepSeek', defaultModel: 'deepseek-chat' },

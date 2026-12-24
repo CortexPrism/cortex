@@ -253,7 +253,7 @@ Add to `~/.cortex/config.json` to customize:
 {
   "security": {
     "enabled": true,
-    "supervisorModel": "gemini-2.0-flash",
+    "supervisorModel": "gemini-3.6-flash",
     "approvalTimeoutSeconds": 300,
     "grantDurationSeconds": 3600,
     "defaultSensitivity": "sensitive"

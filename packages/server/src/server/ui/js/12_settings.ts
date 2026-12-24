@@ -4,7 +4,7 @@ export const JS_12_SETTINGS = `
 const PROVIDER_META = {
   openai:      { label: 'OpenAI',           defaultModel: 'gpt-4o',                                          needsBaseUrl: false, needsSecret: false, defaultBaseUrl: '' },
   anthropic:   { label: 'Anthropic',        defaultModel: 'claude-sonnet-4-5',                               needsBaseUrl: false, needsSecret: false, defaultBaseUrl: '' },
-  google:      { label: 'Google Gemini',    defaultModel: 'gemini-2.0-flash',                                needsBaseUrl: false, needsSecret: false, defaultBaseUrl: '' },
+  google:      { label: 'Google Gemini',    defaultModel: 'gemini-3.6-flash',                                needsBaseUrl: false, needsSecret: false, defaultBaseUrl: '' },
   mistral:     { label: 'Mistral',          defaultModel: 'mistral-large-latest',                            needsBaseUrl: false, needsSecret: false, defaultBaseUrl: '' },
   groq:        { label: 'Groq',             defaultModel: 'llama-3.3-70b-versatile',                         needsBaseUrl: false, needsSecret: false, defaultBaseUrl: '' },
   deepseek:    { label: 'DeepSeek',         defaultModel: 'deepseek-chat',                                   needsBaseUrl: false, needsSecret: false, defaultBaseUrl: '' },
