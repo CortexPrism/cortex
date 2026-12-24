@@ -398,7 +398,7 @@ Security is enabled by default. To customize:
 {
   "security": {
     "enabled": true,
-    "supervisorModel": "gemini-2.0-flash",
+    "supervisorModel": "gemini-3.6-flash",
     "approvalTimeoutSeconds": 300,
     "grantDurationSeconds": 3600
   }

@@ -95,7 +95,7 @@ function cacheDecision(
 
 /**
  * Use Model Quartermaster or config default to select optimal supervisor model
- * Prefer fast, cheap models (gemini-2.0-flash, gpt-4o-mini, claude-3.5-haiku)
+ * Prefer fast, cheap models (gemini-3.6-flash, gpt-4o-mini, claude-3.5-haiku)
  */
 export async function selectSupervisorModel(): Promise<{ provider: ProviderKind; model: string }> {
   const config = await loadConfig();
@@ -145,13 +145,13 @@ export async function selectSupervisorModel(): Promise<{ provider: ProviderKind;
   }
 
   // For now, use config default or hardcoded fallback to fast/cheap models
-  // Priority order: gemini-2.0-flash > gpt-4o-mini > claude-3.5-haiku
+  // Priority order: gemini-3.6-flash > gpt-4o-mini > claude-3.5-haiku
 
-  // Check if Google provider is available with Gemini 2.0 Flash
+  // Check if Google provider is available with Gemini 3.6 Flash
   if (config.providers.google?.apiKey) {
     return {
       provider: 'google',
-      model: 'gemini-2.0-flash-exp',
+      model: 'gemini-3.6-flash',
     };
   }
 

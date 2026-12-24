@@ -48,7 +48,7 @@ function toGoogleParts(
 
 export class GoogleProvider implements LLMProvider {
   readonly name = 'google';
-  readonly defaultModel = 'gemini-2.0-flash';
+  readonly defaultModel = 'gemini-3.6-flash';
 
   private genAI: GoogleGenerativeAI;
   private pricing: PricingMap;

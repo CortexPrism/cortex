@@ -682,7 +682,7 @@ Config file: `~/.cortex/config.json` (created by `cortex setup`)
   "providers": {
     "anthropic": { "kind": "anthropic", "model": "claude-sonnet-4-5", "apiKey": "sk-..." },
     "openai": { "kind": "openai", "model": "gpt-4o", "apiKey": "sk-..." },
-    "google": { "kind": "google", "model": "gemini-2.0-flash", "apiKey": "..." },
+    "google": { "kind": "google", "model": "gemini-3.6-flash", "apiKey": "..." },
     "mistral": { "kind": "mistral", "model": "mistral-large-latest", "apiKey": "..." },
     "groq": { "kind": "groq", "model": "llama-3.3-70b-versatile", "apiKey": "gsk_..." },
     "deepseek": { "kind": "deepseek", "model": "deepseek-chat", "apiKey": "sk-..." },
